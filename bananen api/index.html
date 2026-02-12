@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bananenverzameling</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>🍌 Mijn Bananenverzameling 🍌</h1>
+
+    <button onclick="laadBananen()">Laad Bananen</button>
+
+    <!-- formulier nieuw object -->
+    <section id="add-form">
+        <h2>Nieuwe banaan toevoegen</h2>
+        <input id="new-banaam" placeholder="Banaam">
+        <input id="new-hangwagen" placeholder="Banaanhangwagen">
+        <button onclick="addBanaan()">Toevoegen</button>
+        <button onclick="pisangAmbon()">+50 Pisang Ambon</button>
+    </section>
+
+    <!-- container voor lijst -->
+    <section id="bananen-lijst">
+        <h2>Alle bananen</h2>
+        <div id="lijst"></div>
+        <div id="paginatie" class="paginatie"></div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>

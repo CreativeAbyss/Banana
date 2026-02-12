@@ -1,0 +1,93 @@
+body {
+    background: #fff8b5;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #6b4f00;
+}
+
+#add-form, #bananen-lijst {
+    margin: 20px auto;
+    max-width: 600px;
+    background: #ffe77a;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0px 0px 8px rgba(0,0,0,0.2);
+}
+
+input {
+    width: calc(50% - 10px);
+    margin: 5px;
+    padding: 8px;
+}
+
+button {
+    padding: 8px 12px;
+    background: #ffdd55;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 5px;
+}
+
+button:hover {
+    background: #ffd633;
+}
+
+.banaan-item {
+    background: #fff;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 4px rgba(0,0,0,0.1);
+}
+
+.banaan-item:nth-child(even) {
+    background: #fdf6da;
+}
+
+.banaan-item-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.banaan-info {
+    flex: 1;
+}
+
+.banaan-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 0;
+}
+
+.banaan-buttons button {
+    margin: 0;
+    white-space: nowrap;
+}
+
+.paginatie {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(107, 79, 0, 0.2);
+}
+
+.paginatie-info {
+    font-weight: bold;
+    color: #6b4f00;
+}
+
+.paginatie button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
