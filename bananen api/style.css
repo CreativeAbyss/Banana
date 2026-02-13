@@ -1,18 +1,34 @@
 body {
-    background: #fff8b5;
+    background: #fde259;
     font-family: Arial, sans-serif;
     padding: 20px;
 }
+
+body::before {
+    content: '';
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    width: 800px;
+    height: 800px;
+    background-image: url('../image/Banaan.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: bottom right;
+    opacity: 0.3;
+    pointer-events: none;
+    z-index: 0;
+  }
 
 h1 {
     text-align: center;
     color: #6b4f00;
 }
 
-#add-form, #bananen-lijst {
+#header, #laad-btn, #add-form, #bananen-lijst {
     margin: 20px auto;
     max-width: 600px;
-    background: #ffe77a;
+    background: #fdeeaa;
     padding: 15px;
     border-radius: 12px;
     box-shadow: 0px 0px 8px rgba(0,0,0,0.2);
@@ -31,10 +47,21 @@ button {
     cursor: pointer;
     font-weight: bold;
     margin: 5px;
+    margin-right: 5px;
 }
 
 button:hover {
     background: #ffd633;
+}
+
+.laden {
+    display: block;
+    width: calc(100% - 10px);
+    background: #ffdd55;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 5px; /* houdt links én rechts dezelfde marge */
 }
 
 .banaan-item {
